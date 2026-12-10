@@ -33,6 +33,8 @@ sections:
     id: papers
     content:
       title: Recent Publications
+      sort_by: Weight
+      sort_ascending: true
       text: ''
       filters:
         folders:
