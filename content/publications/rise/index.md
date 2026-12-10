@@ -25,9 +25,8 @@ tags:
   - Attention Mechanisms
 
 links:
-  - type: preprint
-    url: https://arxiv.org/abs/2612.10205
   - type: pdf
+    label: Paper
     url: https://arxiv.org/pdf/2612.10205
   - type: code
     url: https://github.com/whitesweater/UniRank-RISE

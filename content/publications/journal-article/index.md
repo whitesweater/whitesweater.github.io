@@ -45,9 +45,8 @@ hugoblox:
   ids: {}
 
 links:
-  - type: preprint
-    url: https://arxiv.org/abs/2608.12429
   - type: pdf
+    label: Paper
     url: https://arxiv.org/pdf/2608.12429
   - type: code
     url: https://github.com/Eilok/SynWeaver

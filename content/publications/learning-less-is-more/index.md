@@ -29,9 +29,8 @@ featured: false
 hugoblox:
   ids: {}
 links:
-  - type: preprint
-    url: https://arxiv.org/abs/2605.10504
   - type: pdf
+    label: Paper
     url: https://arxiv.org/pdf/2605.10504
 image:
   caption: ""

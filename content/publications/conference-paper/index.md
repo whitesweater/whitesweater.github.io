@@ -24,9 +24,8 @@ tags:
 featured: true
 
 links:
-  - type: preprint
-    url: https://arxiv.org/abs/2612.10208
   - type: pdf
+    label: Paper
     url: https://arxiv.org/pdf/2612.10208
 
 image:

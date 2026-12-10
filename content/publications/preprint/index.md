@@ -40,10 +40,8 @@ hugoblox:
   ids: {}
 
 links:
-  - type: custom
-    label: ACL Anthology
-    url: https://aclanthology.org/2026.findings-emnlp.1773/
   - type: pdf
+    label: Paper
     url: https://aclanthology.org/2026.findings-emnlp.1773.pdf
   - type: code
     url: https://github.com/whitesweater/WIDER
