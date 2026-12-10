@@ -29,18 +29,6 @@ sections:
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
-  - block: markdown
-    content:
-      title: '📚 Research'
-      subtitle: ''
-      text: |-
-        I work on implicit chain-of-thought reasoning, continuous latent-space reasoning, and language model reasoning systems.
-
-        My current projects study how latent tokens behave during multi-step reasoning, how to stabilize continuous reasoning trajectories, and how to improve the representational capacity of implicit reasoning.
-
-        This site collects my publications, research projects, technical notes, and selected writing.
-    design:
-      columns: '1'
   - block: collection
     id: papers
     content:
