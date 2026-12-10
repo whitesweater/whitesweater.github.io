@@ -39,7 +39,7 @@ body::after {
   border: 0;
   border-radius: 0;
   box-shadow: none;
-  transform: scale(1.65) translate(-14%, 6%);
+  transform: scale(1.55) translate(-14%, 1%);
   transform-origin: center;
 }
 
