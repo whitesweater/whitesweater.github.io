@@ -45,22 +45,12 @@ hugoblox:
   ids: {}
 
 links:
+  - type: preprint
+    url: https://arxiv.org/abs/2608.12429
   - type: pdf
-    url: ""
+    url: https://arxiv.org/pdf/2608.12429
   - type: code
-    url: ""
-  - type: dataset
-    url: ""
-  - type: poster
-    url: ""
-  - type: project
-    url: ""
-  - type: slides
-    url: ""
-  - type: source
-    url: ""
-  - type: video
-    url: ""
+    url: https://github.com/Eilok/SynWeaver
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 

@@ -29,14 +29,10 @@ featured: false
 hugoblox:
   ids: {}
 links:
+  - type: preprint
+    url: https://arxiv.org/abs/2605.10504
   - type: pdf
-    url: ""
-  - type: code
-    url: ""
-  - type: dataset
-    url: ""
-  - type: slides
-    url: ""
+    url: https://arxiv.org/pdf/2605.10504
 image:
   caption: ""
   focal_point: ""
